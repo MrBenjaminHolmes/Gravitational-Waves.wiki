@@ -27,7 +27,7 @@ plt.loglog(gw15ASD, label='GW150914')
 plt.legend()
 plt.show()
 ```
-### Results 📈
+## Results 📈
 
 ![Alt text](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/images/noiseComparison.png)
 
