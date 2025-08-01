@@ -26,4 +26,4 @@ plt.show()
 
 ![Alt text](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/images/noiseComparison.png)
 
-As you can see the blue line representing the  _GW190412_ is lower than the _GW150914_. This means the _GW190412_ is better around the important 100Hz range which is common for gravitational waves. This also shows the improvments made by the instruments between the two events
+From the plot, we can see that the blue line _(GW190412)_ lies below the orange line _(GW150914)_ around the crucial ~100 Hz frequency range, which is especially important for gravitational wave signals. This indicates that the noise level was lower during the _GW190412_ event, reflecting improved detector sensitivity and upgrades made between these two observations.
