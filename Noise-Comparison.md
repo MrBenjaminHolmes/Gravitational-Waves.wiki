@@ -3,7 +3,7 @@ This exercise involved comparing the noise between to events. _GW190412_ and _GW
 
 The full code for this noise comparison is available in the repository in the file:
 
-[`scripts/noise_comparison.py`](./scripts/noise_comparison.py)
+[`noiseComparison.py`](.noiseComparison.py)
 
 ```python
 from gwpy.timeseries import TimeSeries
