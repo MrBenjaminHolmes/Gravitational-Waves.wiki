@@ -1,5 +1,10 @@
 This exercise involved comparing the noise between to events. _GW190412_ and _GW150914_.
 
+## Task 📋
+
+Make an ASD around the time of an O3 event, GW190412 for L1 detector . Compare this with the ASDs around GW150914 for L1 detector. Which data have lower noise - and so are more sensitive - around 100 Hz?
+
+## Code ⌨️
 Here you can find the full code: [`noiseComparison.py`](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/scripts/noiseComparison.py)
 ```python
 from gwpy.timeseries import TimeSeries
