@@ -5,7 +5,7 @@ In this exercise I was required to make a spectogram for the _GW170817_ Event
 Make a spectrogram of data for 10 minutes around the _GW170817_ detection for the LIGO-Livingston detector
 
 ## Code ⌨️
-Here you can find the full code: [`Spectogram.py`](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/scripts/Spectogram.py)
+Here you can find the full code: [`Spectogram.py`](https://github.com/MrBenjaminHolmes/Gravitational-Waves/blob/main/scripts/Spectogram.py)
 ```python
 gps = event_gps("GW170817")
 ldata = TimeSeries.fetch_open_data("L1", gps - 300, gps + 300, cache=True)
