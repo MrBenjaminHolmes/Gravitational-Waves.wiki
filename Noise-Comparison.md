@@ -1,10 +1,6 @@
 This exercise involved comparing the noise between to events. _GW190412_ and _GW150914_.
 
-
-The full code for this noise comparison is available in the repository in the file:
-
-[`noiseComparison.py`](.noiseComparison.py)
-
+Here you can find the full code: [`noiseComparison.py`](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/scripts/noiseComparison.py)
 ```python
 from gwpy.timeseries import TimeSeries
 from pycbc.events import event_gps
@@ -25,3 +21,9 @@ plt.loglog(gw19ASD, label='GW190412')
 plt.loglog(gw15ASD, label='GW150914')
 plt.legend()
 plt.show()
+```
+### Results 📈
+
+![Alt text](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/images/noiseComparison.png)
+
+As you can see the blue line representing the  _GW190412_ is lower than the _GW150914_. This means the _GW190412_ is better around the important 100Hz range which is common for gravitational waves. This also shows the improvments made by the instruments between the two events
