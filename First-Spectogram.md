@@ -36,4 +36,4 @@ In addition to the signal itself, we also observe background noise consistently 
 
 * Thermal and instrumental noise at mid-to-high frequencies
 
-* Environmental interference, most notably a persistent horizontal line at ~60 Hz, which is due to electrical mains power in the United States. This line is clearly visible and does not vary with time, indicating its instrumental (non-astrophysical) origin.
+* Environmental interference, most notably a persistent horizontal line at ~60 Hz, which is due to electrical mains power in the United States. This line is clearly visible and does not vary with time, indicating its instrumental (non-astrophysical) origin. (_For more information on this view_: [Interference Page](../Interference))
