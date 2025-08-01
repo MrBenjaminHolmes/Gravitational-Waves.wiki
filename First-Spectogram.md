@@ -2,7 +2,7 @@ In this exercise I was required to make a spectogram for the _GW170817_ Event
 
 ## Task 📋
 
-Make a spectrogram of data for 10 minutes around the _GW170817 _detection for the LIGO-Livingston detector
+Make a spectrogram of data for 10 minutes around the _GW170817_ detection for the LIGO-Livingston detector
 
 ## Code ⌨️
 Here you can find the full code: [`Spectogram.py`](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/scripts/Spectogram.py)
