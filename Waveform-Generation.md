@@ -49,4 +49,4 @@ plt.show()
 
 ## Analysis 🔎
 
-These plots illustrate how the fabric of spacetime is disturbed by the inspiral and merger of two neutron stars, as captured through gravitational waves. In the full signal plot, the dominant plus polarization (h₊) is visible over a long duration, representing the characteristic "chirp" of the waveform. When zooming into the final moments before the merger, both plus (h₊) and cross (h×) polarizations become more distinguishable. Their interference patterns reflect the stretching and squeezing of spacetime as the binary system radiates energy.
+These plots illustrate how the fabric of spacetime is disturbed by the inspiral and merger of two neutron stars, as captured through gravitational waves. Their interference patterns, shown in the second figure, reflect the stretching and squeezing of spacetime as the binary system radiates energy. We can also see how the signal happens over a matter of minutes when a starting frequency of 30Hz is chosen.
