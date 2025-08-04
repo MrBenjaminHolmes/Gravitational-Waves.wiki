@@ -105,4 +105,20 @@ As we can see the program picked out the hidden signal. This is obviously just a
 ![Alt text](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/images/CrossCorrelation.png)
 
 These histograms show the distributions of the whitened noise and the cross-correlation output, respectively. Both approximate a Gaussian distribution, confirming that the whitening and matched filtering process is working as intended. The Gaussian nature means standard Gaussian statistics can be used to 
-furthe analyse the whitened data.
+further analyse the whitened data.
+
+```python
+#Order Cross-Correlation in Size
+peak_index = numpy.argmax(numpy.abs(cross_correlation))
+peak_time = times[peak_index]
+peak_value = cross_correlation[peak_idx]
+
+print("Signal Location: ",peak_time,"S")
+
+signal_value = numpy.abs(peak_val)/numpy.std(cross_correlation)
+print("Signal Value:", signal_value)
+```
+
+Finally I located the peak using the cross correlation data and computed a SNR value for the signal
+
+$\displaystyle \text{SNR} = \frac{|\text{peak}|}{\sigma_{\text{cross}}}$
