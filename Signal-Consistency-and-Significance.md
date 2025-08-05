@@ -108,6 +108,46 @@ $$
 
 This test helps distinguish true astrophysical signals from detector noise or glitches.
 
+#### Example
+Let the **SNR** at this point be 8.
+
+In our case, the PSD shows the power across frequencies should be equal.
+
+| Bin | Expected % | Power Expected | Actual Power |
+|-----|------------|----------------|--------------|
+| 1   | 25%        | 2.0            | 2.1          |
+| 2   | 25%        | 2.0            | 1.9          |
+| 3   | 25%        | 2.0            | 2.0          |
+| 4   | 25%        | 2.0            | 2.0          |
+
+Since,
+
+$$
+\chi^2 = \sum_{i=1}^p \left( \rho_i - \frac{\rho}{p} \right)^2
+$$
+
+$$
+\chi^2 = \sum_{i=1}^4 (\rho_i - 2)^2 = (2.1 - 2)^2 + (1.9 - 2)^2 + (2.0 - 2)^2 + (2.0 - 2)^2
+$$
+
+$$
+= (0.1)^2 + (-0.1)^2 + 0^2 + 0^2 = 0.01 + 0.01 + 0 + 0 = 0.02
+$$
+
+Degrees of freedom are:
+
+$$
+dof = 2p - 2 = 2 \times 4 - 2 = 6
+$$
+
+Finally, the reduced chi-squared is:
+
+$$
+\chi^2_r = \frac{\chi^2}{dof} = \frac{0.02}{6} \approx 0.0033
+$$
+
+This low value indicates the power distribution across frequency bins is very consistent with expectations, suggesting a good signal or Gaussian noise.
+
 ## Results 📈
 
 ![Alt text](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/images/consistancySNR.png)
