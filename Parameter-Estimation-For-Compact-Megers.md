@@ -116,7 +116,7 @@ $$
 \mathcal{M} = \frac{(m_1 m_2)^{3/5}}{(m_1 + m_2)^{1/5}}
 $$
 
-The **chirp mass** is a specific combination of the two black hole masses, \(m_1\) and \(m_2\)
+The **chirp mass** is a specific combination of the two black hole masses, `M1` and  `M2`
 
 ### Mass Ratio
 
@@ -124,4 +124,4 @@ $$
 q = \frac{m_2}{m_1}
 $$
 
-The **mass ratio** quantifies the relative size of the two black holes, with \(q \leq 1\). A mass ratio near 1 indicates nearly equal masses, whereas smaller values indicate asymmetric mergers.
+The **mass ratio** quantifies the relative size of the two black holes. A mass ratio near 1 indicates nearly equal masses, whereas smaller values indicate asymmetric mergers.
