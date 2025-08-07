@@ -118,3 +118,46 @@ $$f$$ `start frequency`, $$df$$ ` frequency change` and $${\alpha}$$ `alpha` and
 ![MtCorner](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/images/MtCorner.png)
 ![MtFit](https://github.com/MrBenjaminHolmes/Gravitational-Waves-Workshop/blob/main/images/MtFit.png)
 
+# Comparing Models
+
+We can visually see that `M(t)` is much better then `M(s)` however to quanitfy this we can caluculate the **Bayes factor**
+
+## Code ⌨️
+```python
+result_Mt = bilby.run_sampler(
+    likelihood_Mt,
+    priors_Mt,
+    label="model_Mt",
+    outdir="toy_model",
+    clean=True,
+    sampler="dynesty",
+    sample="rwalk",
+    nsamples=1000,
+    verbose = False,
+    printdt=5,
+    nlive=500,
+    L1steps=1,
+)
+
+result_Ms = bilby.run_sampler(
+    likelihood_Ms,
+    priors_Ms,
+    label="model_Ms",
+    outdir="toy_model",
+    clean=True,
+    sampler="dynesty",
+    sample="rwalk",
+    nsamples=1000,
+    verbose = False,
+    printdt=5,
+    nlive=500,
+    L1steps=1,
+)
+print(f"Bayes Factor (Mt vs Ms): {numpy.exp(result_Mt.log_evidence - result_Ms.log_evidence):.3e} → Decisive evidence for Mt")
+```
+## Results 📈
+
+Bayes Factor (Mt vs Ms): 7.698e+19 → Decisive evidence for Mt
+
+This numerically shows how `M(t)` is **much** better then `M(s)`
+
