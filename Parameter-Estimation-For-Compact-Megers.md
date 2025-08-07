@@ -118,7 +118,7 @@ $$
 
 The **chirp mass** is a specific combination of the two black hole masses, \(m_1\) and \(m_2\)
 
-### Mass Ratio (\(q\))
+### Mass Ratio
 
 $$
 q = \frac{m_2}{m_1}
