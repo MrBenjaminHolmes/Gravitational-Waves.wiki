@@ -1,7 +1,6 @@
 # 📚 Gravitational Wave Workshop 2025
 
 **[🏠 Home](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Home)**  
-**[🌌 Welcome](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Welcome-%F0%9F%8C%8C)**  
 
 ---
 
