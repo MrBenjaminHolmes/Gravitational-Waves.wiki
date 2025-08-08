@@ -7,7 +7,7 @@
 ## 🔍 Data Exploration
 - [Noise Comparison](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Noise-Comparison)
 - [First Spectrogram](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/First-Spectogram)
-- [Q-Transforms](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Q-Transforms)
+- [Q-Transforms](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Q%E2%80%90Transforms)
 - [Binary Mass vs Strain](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Binary-Mass-VS-Strain)
 
 ## 🛠 Signal Processing
