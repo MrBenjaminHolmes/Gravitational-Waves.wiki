@@ -7,7 +7,7 @@ This wiki serves as a companion to the repository where I’m working through th
 1. [Home](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Home) – Start here.  
 2. [Noise Comparison](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Noise-Comparison) – Comparing different types of detector noise.  
 3. [First Spectrogram](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/First-Spectogram) – Creating your first time-frequency visualization of a gravitational wave signal.  
-4. [Q-Transforms](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Q-Transforms) – Using the Q-transform for time-frequency signal analysis.  
+4. [Q-Transforms](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Q%E2%80%90Transforms) – Using the Q-transform for time-frequency signal analysis.  
 5. [Binary Mass vs Strain](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Binary-Mass-VS-Strain) – Exploring the relationship between binary system mass and the strain signal.  
 6. [Waveform Generation](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Waveform-Generation) – Simulating gravitational waveforms for analysis.  
 7. [Interference](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Interference) – Understanding signal interference and its effect on detection.  
