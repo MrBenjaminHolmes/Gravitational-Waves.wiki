@@ -23,4 +23,7 @@
 - [Parameter Estimation for Compact Mergers](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Parameter-Estimation-For-Compact-Megers)
 - [Using Published Posterior Samples](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Using-Published-Posterior-Samples)
 
+## 🏆 Data Challenge
+- [Challenge Overview](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Data-Challenge)
+
 ---
