@@ -25,5 +25,6 @@
 
 ## 🏆 Data Challenge
 - [Challenge Overview](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Data-Challenge)
+- [Challenge 1 🏅](https://github.com/MrBenjaminHolmes/Gravitational-Waves/wiki/Challenge-1-%F0%9F%8F%85)
 
 ---
